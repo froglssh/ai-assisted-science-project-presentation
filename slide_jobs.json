@@ -1,5 +1,5 @@
 {
-  "run_status": "jobs_prepared",
+  "run_status": "slides_recorded",
   "deck_name": "AI輔助專題研究與科展競賽＿教學簡報",
   "selected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
   "sample_generation_method": {
@@ -1751,9 +1751,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782468803.8605518
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_43_candidate.png",
+        "selected_source_sha256": "cc046b46b6c76442f627b3b0384c1e5e267ac98d3ccbd343ea8181c23f1f997f",
+        "final_image": "origin_image/slide_43.png",
+        "final_image_sha256": "cc046b46b6c76442f627b3b0384c1e5e267ac98d3ccbd343ea8181c23f1f997f",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:14:25Z"
+      },
       "blocker": null
     },
     {
@@ -1772,9 +1790,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782468910.967356
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_44_candidate.png",
+        "selected_source_sha256": "4cb9782c2fd7d0cbfe3f39f507fbda95748a556127ff065c42c1ec942f604b49",
+        "final_image": "origin_image/slide_44.png",
+        "final_image_sha256": "4cb9782c2fd7d0cbfe3f39f507fbda95748a556127ff065c42c1ec942f604b49",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:16:08Z"
+      },
       "blocker": null
     },
     {
@@ -1793,9 +1829,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469013.62753
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_45_candidate.png",
+        "selected_source_sha256": "d4266b3f5dde380a38583eeb596dc19a8aa5f51afa8a07bd81f1d65d0ef34cfb",
+        "final_image": "origin_image/slide_45.png",
+        "final_image_sha256": "d4266b3f5dde380a38583eeb596dc19a8aa5f51afa8a07bd81f1d65d0ef34cfb",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:17:43Z"
+      },
       "blocker": null
     },
     {
@@ -1814,9 +1868,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469108.416859
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_46_candidate.png",
+        "selected_source_sha256": "74a1073e3d9a7aaf0ed604168bb4331dbfeb2cbaaca4916c724a44349564ea38",
+        "final_image": "origin_image/slide_46.png",
+        "final_image_sha256": "74a1073e3d9a7aaf0ed604168bb4331dbfeb2cbaaca4916c724a44349564ea38",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:19:25Z"
+      },
       "blocker": null
     },
     {
@@ -1835,9 +1907,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469210.553792
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_47_candidate.png",
+        "selected_source_sha256": "13a5fa49619ed0ecec8050b3424a7ef9331499e96e424945fcc9be5e42e628c5",
+        "final_image": "origin_image/slide_47.png",
+        "final_image_sha256": "13a5fa49619ed0ecec8050b3424a7ef9331499e96e424945fcc9be5e42e628c5",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:21:03Z"
+      },
       "blocker": null
     },
     {
@@ -1856,9 +1946,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469308.976883
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_48_candidate.png",
+        "selected_source_sha256": "da366bcb398b8bb3344db7db3e2d35c15519c9c4a0940eec7a1993634b4446af",
+        "final_image": "origin_image/slide_48.png",
+        "final_image_sha256": "da366bcb398b8bb3344db7db3e2d35c15519c9c4a0940eec7a1993634b4446af",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:22:44Z"
+      },
       "blocker": null
     },
     {
@@ -1877,9 +1985,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469409.6931388
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_49_candidate.png",
+        "selected_source_sha256": "2200be2b08ea87e4fc9d40062599c773119a450039228b31ad6aabf380db1c02",
+        "final_image": "origin_image/slide_49.png",
+        "final_image_sha256": "2200be2b08ea87e4fc9d40062599c773119a450039228b31ad6aabf380db1c02",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:24:25Z"
+      },
       "blocker": null
     },
     {
@@ -1898,9 +2024,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469510.659963
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_50_candidate.png",
+        "selected_source_sha256": "6309d601dad49d774d6f858427ebdc5a95a56fc139e209d743a110272ff2d7ed",
+        "final_image": "origin_image/slide_50.png",
+        "final_image_sha256": "6309d601dad49d774d6f858427ebdc5a95a56fc139e209d743a110272ff2d7ed",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:26:04Z"
+      },
       "blocker": null
     },
     {
@@ -1919,9 +2063,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469609.087023
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_51_candidate.png",
+        "selected_source_sha256": "6ee81972ecb5fa94c90602fc42da3cde40c2e289d48cd42ba3d99e7f3ba42a3d",
+        "final_image": "origin_image/slide_51.png",
+        "final_image_sha256": "6ee81972ecb5fa94c90602fc42da3cde40c2e289d48cd42ba3d99e7f3ba42a3d",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:27:41Z"
+      },
       "blocker": null
     },
     {
@@ -1940,9 +2102,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469706.700177
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_52_candidate.png",
+        "selected_source_sha256": "c20003647403fb4c849f835b938a5cdb95e766b7ef2d1aba323281b754fdc94a",
+        "final_image": "origin_image/slide_52.png",
+        "final_image_sha256": "c20003647403fb4c849f835b938a5cdb95e766b7ef2d1aba323281b754fdc94a",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:29:15Z"
+      },
       "blocker": null
     },
     {
@@ -1961,9 +2141,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469800.895906
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_53_candidate.png",
+        "selected_source_sha256": "c004ba6ba53d1d551dd874e2af7ed1dc8c0207067a23dd621bb7360946754ccc",
+        "final_image": "origin_image/slide_53.png",
+        "final_image_sha256": "c004ba6ba53d1d551dd874e2af7ed1dc8c0207067a23dd621bb7360946754ccc",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:31:13Z"
+      },
       "blocker": null
     },
     {
@@ -1982,9 +2180,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782469918.4630349
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_54_candidate.png",
+        "selected_source_sha256": "e69fadfe12cd002a4d91dbea55496307349a325b8b93d88c58e7ea54e50593f3",
+        "final_image": "origin_image/slide_54.png",
+        "final_image_sha256": "e69fadfe12cd002a4d91dbea55496307349a325b8b93d88c58e7ea54e50593f3",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:33:02Z"
+      },
       "blocker": null
     },
     {
@@ -2003,9 +2219,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470027.3797991
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_55_candidate.png",
+        "selected_source_sha256": "f948128c8d64b079f5058fe101a31f8126c86f1e05a61bfe281880c8bdc6235d",
+        "final_image": "origin_image/slide_55.png",
+        "final_image_sha256": "f948128c8d64b079f5058fe101a31f8126c86f1e05a61bfe281880c8bdc6235d",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:34:44Z"
+      },
       "blocker": null
     },
     {
@@ -2024,9 +2258,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470129.5041258
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_56_candidate.png",
+        "selected_source_sha256": "eb387a87eccacbcb4c84cd4b765be97e56832e643845fd69e05c0a24203443c2",
+        "final_image": "origin_image/slide_56.png",
+        "final_image_sha256": "eb387a87eccacbcb4c84cd4b765be97e56832e643845fd69e05c0a24203443c2",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:36:35Z"
+      },
       "blocker": null
     },
     {
@@ -2045,9 +2297,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470240.32145
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_57_candidate.png",
+        "selected_source_sha256": "a78b5cd7ed040d62a475a2d23cf5943d50946fafb995bcec173bcd020a76e7c3",
+        "final_image": "origin_image/slide_57.png",
+        "final_image_sha256": "a78b5cd7ed040d62a475a2d23cf5943d50946fafb995bcec173bcd020a76e7c3",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:38:09Z"
+      },
       "blocker": null
     },
     {
@@ -2066,9 +2336,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470334.556841
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_58_candidate.png",
+        "selected_source_sha256": "11c287727d06fb856f2fdc154175b24869389806d3b32bc5307f81c70e9b0f2a",
+        "final_image": "origin_image/slide_58.png",
+        "final_image_sha256": "11c287727d06fb856f2fdc154175b24869389806d3b32bc5307f81c70e9b0f2a",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:39:51Z"
+      },
       "blocker": null
     },
     {
@@ -2087,9 +2375,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470436.702935
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_59_candidate.png",
+        "selected_source_sha256": "f6c843e53c43923e552f8368c340da0b8f7177f85be39d3d0b871fd24c8bb483",
+        "final_image": "origin_image/slide_59.png",
+        "final_image_sha256": "f6c843e53c43923e552f8368c340da0b8f7177f85be39d3d0b871fd24c8bb483",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:41:30Z"
+      },
       "blocker": null
     },
     {
@@ -2108,9 +2414,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470535.400418
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_60_candidate.png",
+        "selected_source_sha256": "09b9415345878d1e9053aab31db33c45bb49a18f5e160adec65dfb31b2a0d4f3",
+        "final_image": "origin_image/slide_60.png",
+        "final_image_sha256": "09b9415345878d1e9053aab31db33c45bb49a18f5e160adec65dfb31b2a0d4f3",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:43:01Z"
+      },
       "blocker": null
     },
     {
@@ -2129,9 +2453,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470626.382048
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_61_candidate.png",
+        "selected_source_sha256": "ce37d773375850bcb4bef13ab443dc34f959b878fc862d251a756b16b90f9813",
+        "final_image": "origin_image/slide_61.png",
+        "final_image_sha256": "ce37d773375850bcb4bef13ab443dc34f959b878fc862d251a756b16b90f9813",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:44:43Z"
+      },
       "blocker": null
     },
     {
@@ -2150,9 +2492,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470728.137685
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_62_candidate.png",
+        "selected_source_sha256": "e4eaa659a74782c243d4c1cf4e9469b85774a5130b2a73a5b2ee2f1453fc041d",
+        "final_image": "origin_image/slide_62.png",
+        "final_image_sha256": "e4eaa659a74782c243d4c1cf4e9469b85774a5130b2a73a5b2ee2f1453fc041d",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:46:32Z"
+      },
       "blocker": null
     },
     {
@@ -2171,9 +2531,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470837.319159
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_63_candidate.png",
+        "selected_source_sha256": "177186660a9d3942e6198cdf55171a54b48b33b384f70340cc8b86d4896555f3",
+        "final_image": "origin_image/slide_63.png",
+        "final_image_sha256": "177186660a9d3942e6198cdf55171a54b48b33b384f70340cc8b86d4896555f3",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:48:16Z"
+      },
       "blocker": null
     },
     {
@@ -2192,9 +2570,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782470941.632451
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_64_candidate.png",
+        "selected_source_sha256": "c07367841080c631e5f60a9076bba5cf06f694515a7bcfac8150c0909990950f",
+        "final_image": "origin_image/slide_64.png",
+        "final_image_sha256": "c07367841080c631e5f60a9076bba5cf06f694515a7bcfac8150c0909990950f",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:49:49Z"
+      },
       "blocker": null
     },
     {
@@ -2213,9 +2609,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471034.981018
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_65_candidate.png",
+        "selected_source_sha256": "1466a2fde0691bee4b292125f675b54b3ccf445264fe012e01ec8decab765e93",
+        "final_image": "origin_image/slide_65.png",
+        "final_image_sha256": "1466a2fde0691bee4b292125f675b54b3ccf445264fe012e01ec8decab765e93",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:51:20Z"
+      },
       "blocker": null
     },
     {
@@ -2234,9 +2648,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471125.791666
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_66_candidate.png",
+        "selected_source_sha256": "4c6dff112393a71b4f88185a47f17f119c6c3a266383461487eed8d1cf759802",
+        "final_image": "origin_image/slide_66.png",
+        "final_image_sha256": "4c6dff112393a71b4f88185a47f17f119c6c3a266383461487eed8d1cf759802",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:52:55Z"
+      },
       "blocker": null
     },
     {
@@ -2255,9 +2687,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471220.782423
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_67_candidate.png",
+        "selected_source_sha256": "3d5c23e848c5565ca95fbe8fdb9dc5db6b9e34696def13b477fb55ea4f93b0d1",
+        "final_image": "origin_image/slide_67.png",
+        "final_image_sha256": "3d5c23e848c5565ca95fbe8fdb9dc5db6b9e34696def13b477fb55ea4f93b0d1",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:54:34Z"
+      },
       "blocker": null
     },
     {
@@ -2276,9 +2726,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471319.6240032
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_68_candidate.png",
+        "selected_source_sha256": "ebb627b65be5471d438ab5f2b9fe4843e32de8131744d7d99307925aec9ec49b",
+        "final_image": "origin_image/slide_68.png",
+        "final_image_sha256": "ebb627b65be5471d438ab5f2b9fe4843e32de8131744d7d99307925aec9ec49b",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:56:02Z"
+      },
       "blocker": null
     },
     {
@@ -2297,9 +2765,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471407.35373
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_69_candidate.png",
+        "selected_source_sha256": "b9efbe7cfe168afae9a70a756718087fbec7f3a672e75dba80d2260df224f110",
+        "final_image": "origin_image/slide_69.png",
+        "final_image_sha256": "b9efbe7cfe168afae9a70a756718087fbec7f3a672e75dba80d2260df224f110",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:57:48Z"
+      },
       "blocker": null
     },
     {
@@ -2318,9 +2804,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471513.3284311
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_70_candidate.png",
+        "selected_source_sha256": "ad816b9feff967d4a2640f392c5a29c95fef1d5b0b933df4f771dce7f51a2f3c",
+        "final_image": "origin_image/slide_70.png",
+        "final_image_sha256": "ad816b9feff967d4a2640f392c5a29c95fef1d5b0b933df4f771dce7f51a2f3c",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T10:59:25Z"
+      },
       "blocker": null
     },
     {
@@ -2339,9 +2843,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471610.858588
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_71_candidate.png",
+        "selected_source_sha256": "d0bab692a525c9d28916a78ff44aa2f3593e9156ec346b067a6b22f9e84e3cff",
+        "final_image": "origin_image/slide_71.png",
+        "final_image_sha256": "d0bab692a525c9d28916a78ff44aa2f3593e9156ec346b067a6b22f9e84e3cff",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:01:01Z"
+      },
       "blocker": null
     },
     {
@@ -2360,9 +2882,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471706.996175
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_72_candidate.png",
+        "selected_source_sha256": "9e841da671a3086a3d9a0f92495e9d1400c0da7a1673e15a2e4870dda864d3ab",
+        "final_image": "origin_image/slide_72.png",
+        "final_image_sha256": "9e841da671a3086a3d9a0f92495e9d1400c0da7a1673e15a2e4870dda864d3ab",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:02:52Z"
+      },
       "blocker": null
     },
     {
@@ -2381,9 +2921,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471817.043275
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_73_candidate.png",
+        "selected_source_sha256": "f616459b68f2020ff0c1b7eb9b6646a174faafed65ac0e573e714af935c7a89c",
+        "final_image": "origin_image/slide_73.png",
+        "final_image_sha256": "f616459b68f2020ff0c1b7eb9b6646a174faafed65ac0e573e714af935c7a89c",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:04:41Z"
+      },
       "blocker": null
     },
     {
@@ -2402,9 +2960,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782471926.065231
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_74_candidate.png",
+        "selected_source_sha256": "e0317d20d9df5a6fb4bb81f49646eff3bbf0611d6d0dee9855a5eea8d546192f",
+        "final_image": "origin_image/slide_74.png",
+        "final_image_sha256": "e0317d20d9df5a6fb4bb81f49646eff3bbf0611d6d0dee9855a5eea8d546192f",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:06:20Z"
+      },
       "blocker": null
     },
     {
@@ -2423,9 +2999,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782472025.237227
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_75_candidate.png",
+        "selected_source_sha256": "5624f5a2f2dc566cf20a551123266e3f3c2b981c108e47c050551d0cdd054d19",
+        "final_image": "origin_image/slide_75.png",
+        "final_image_sha256": "5624f5a2f2dc566cf20a551123266e3f3c2b981c108e47c050551d0cdd054d19",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:08:01Z"
+      },
       "blocker": null
     },
     {
@@ -2444,9 +3038,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782472126.280035
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_76_candidate.png",
+        "selected_source_sha256": "e0af9c478b4c86b0da8ed62543b38c4bb184020994be37a7454e9c9ee13f55a2",
+        "final_image": "origin_image/slide_76.png",
+        "final_image_sha256": "e0af9c478b4c86b0da8ed62543b38c4bb184020994be37a7454e9c9ee13f55a2",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:09:40Z"
+      },
       "blocker": null
     },
     {
@@ -2465,9 +3077,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782472225.3597271
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_77_candidate.png",
+        "selected_source_sha256": "15898c8911c1c151d9918d57c10c08a80f842a7c4927b61fa58e2e1748acc04a",
+        "final_image": "origin_image/slide_77.png",
+        "final_image_sha256": "15898c8911c1c151d9918d57c10c08a80f842a7c4927b61fa58e2e1748acc04a",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:11:19Z"
+      },
       "blocker": null
     },
     {
@@ -2486,9 +3116,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782472324.776358
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_78_candidate.png",
+        "selected_source_sha256": "26ac20e34f6afefd1960bbc402e00e820b076c7cadf094abf0babbd584e054bb",
+        "final_image": "origin_image/slide_78.png",
+        "final_image_sha256": "26ac20e34f6afefd1960bbc402e00e820b076c7cadf094abf0babbd584e054bb",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:12:59Z"
+      },
       "blocker": null
     },
     {
@@ -2507,9 +3155,27 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782472424.975744
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_79_candidate.png",
+        "selected_source_sha256": "88a6d429c42b35f7717115a33d95b57d1bb9f0b72fa9d683a08cc11f5f7e1144",
+        "final_image": "origin_image/slide_79.png",
+        "final_image_sha256": "88a6d429c42b35f7717115a33d95b57d1bb9f0b72fa9d683a08cc11f5f7e1144",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:14:41Z"
+      },
       "blocker": null
     },
     {
@@ -2528,11 +3194,29 @@
       ],
       "requires_context_images": false,
       "expected_generation_mode": "generate",
-      "status": "pending",
-      "dispatch": null,
-      "result": null,
+      "status": "recorded",
+      "dispatch": {
+        "agent_id": "local-sequencer",
+        "dispatched_at": 1782472526.688805
+      },
+      "result": {
+        "agent_id": "local-sequencer",
+        "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "selected_source": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/drafts/slide_80_candidate.png",
+        "selected_source_sha256": "9dbda465230ee4d1a969116e6b8824836c301ccf94e853043ea3793e93051b86",
+        "final_image": "origin_image/slide_80.png",
+        "final_image_sha256": "9dbda465230ee4d1a969116e6b8824836c301ccf94e853043ea3793e93051b86",
+        "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+        "expected_backend_labels": [
+          "scripts/image_gen.py --backend auto (codex-oauth)",
+          "scripts/image_gen.py"
+        ],
+        "sample_generation_method_matched": true,
+        "qa_note": "Generated sequentially locally to prevent rate limit.",
+        "recorded_at": "2026-06-26T11:16:11Z"
+      },
       "blocker": null
     }
   ],
-  "updated_at": "2026-06-26T10:12:06Z"
+  "updated_at": "2026-06-26T11:16:11Z"
 }

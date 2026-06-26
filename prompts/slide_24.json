@@ -1,0 +1,49 @@
+{
+  "slide": 24,
+  "title": "避免 AI 幻覺引用",
+  "prompt": "# Codex PPT Slide Image Prompt\n\n## Canvas\n{\n  \"type\": \"16:9 full-slide PowerPoint image\",\n  \"language\": \"Chinese\",\n  \"slide_number\": 24,\n  \"render_slide_number\": false\n}\n\n## Required Background\n{\n  \"deck_context\": {\n    \"source_summary\": \"本教學文件說明教師如何在「不取代學生思考」的前提下，運用生成式 AI 與資料分析工具輔助專題研究與科展競賽。內容涵蓋題目發想、文獻檢索、實驗設計、數據整理、研究報告撰寫、簡報海報製作及答辯準備。\",\n    \"core_claim\": \"生成式 AI 與資料分析工具應作為『研究助教與檢核器』輔助專題研究，核心關鍵在於『學生主導、AI 協作、可查核』以兼顧研究品質與自主誠信。\",\n    \"canonical_terms\": [\n      \"人主導、AI 協作、可查核\",\n      \"操作化 (Operationalization)\",\n      \"前導試驗 (Pilot)\",\n      \"Tidy Data 與資料字典\",\n      \"PREP 回答結構\",\n      \"學術誠信與 AI 揭露\"\n    ]\n  }\n}\n\n## Style Reference Images To Inspect\n\n- Style Reference 1: /Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/origin_image/slide_01.png — approved sample slide style reference; match style only; do not copy layout or content\n\nInspect these images before generation to understand the approved deck style. Do not pass them to the image backend as input images unless this slide explicitly lists them under Input Images.\n\n## Slide\n{\n  \"number\": 24,\n  \"title\": \"避免 AI 幻覺引用\",\n  \"role\": \"concept\",\n  \"intent\": null\n}\n\n## Text\n{\n  \"title\": \"避免 AI 幻覺引用\",\n  \"key_points\": [\n    \"AI 的幻覺風險：AI 容易編造不存在的論文、作者與 DOI\",\n    \"回查三步驟：資料庫檢索 → 找到原文 → 核對內容\",\n    \"硬規則：正文引用旁必須有可回查的來源資訊，查不到不寫\"\n  ],\n  \"speaker_focus\": null\n}\n\n## Layout\n{\n  \"role\": \"concept\",\n  \"intent\": \"一個印章蓋在文獻檔案上，寫著「可回查 / 具真實 DOI」。\",\n  \"composition\": \"Visual style: concept presentation slide with clear textual points.\",\n  \"variation_rule\": \"keep clean sans-serif layout\"\n}\n\n## Visual Elements\n{\n  \"main_visual\": \"一個印章蓋在文獻檔案上，寫著「可回查 / 具真實 DOI」。\",\n  \"supporting_elements\": \"minimal vector card layout\"\n}\n\n## Constraints\n[\n  \"The final image itself must contain the title and key points.\",\n  \"Ensure all text is readable and correctly spelled.\"\n]\n\n## Style Reference Rule\nUse the approved sample-slide style reference as visual guidance only. Match its palette, typography mood, density, texture, and overall visual identity. Do not copy its exact layout unless this slide's layout explicitly asks for it. For normal new slide generation, use the generate endpoint and express the inspected style through the prompt instead of attaching the sample as an edit input.\n\n## Universal Constraints\n- The final image itself must contain the title and key points.\n- Render Chinese text exactly and legibly; avoid garbled characters.\n- Keep the confirmed deck style consistent while varying layout by slide role.\n- No watermark, unrelated logo, or extra slide number.\n",
+  "out": "slide_24.png",
+  "candidate_out": "drafts/slide_24_candidate.png",
+  "input_images": [],
+  "style_reference_images": [
+    {
+      "path": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/origin_image/slide_01.png",
+      "role": "approved sample slide style reference",
+      "fidelity": "match style only; do not copy layout or content"
+    }
+  ],
+  "requires_context_images": false,
+  "expected_generation_mode": "generate",
+  "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+  "sample_generation_method": {
+    "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+    "tool_name": "scripts/image_gen.py",
+    "mode": "generate",
+    "prompt_source": "Visual brief of Slide 1 (Cover) based on Style A.",
+    "size": "1024x576 (16:9)",
+    "quality": "standard",
+    "approved_sample_path": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/origin_image/slide_01.png"
+  },
+  "generation_contract": {
+    "must_use_selected_image_backend": true,
+    "must_match_sample_generation_method": true,
+    "default_mode": "generate",
+    "use_edit_only_when": [
+      "input_images is non-empty",
+      "repairing an existing generated slide"
+    ],
+    "must_inspect_style_reference_images": true,
+    "forbidden_final_image_methods": [
+      "local drawing/rendering scripts",
+      "Pillow-generated slides",
+      "SVG/HTML/CSS/canvas screenshots",
+      "python-pptx/PptxGenJS/native PPT layout screenshots",
+      "manually composited text/image overlays"
+    ],
+    "must_return": [
+      "backend_used",
+      "selected_source",
+      "qa_note"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "slide": 75,
+  "title": "示例：資料欄位與分析計畫",
+  "prompt": "# Codex PPT Slide Image Prompt\n\n## Canvas\n{\n  \"type\": \"16:9 full-slide PowerPoint image\",\n  \"language\": \"Chinese\",\n  \"slide_number\": 75,\n  \"render_slide_number\": false\n}\n\n## Required Background\n{\n  \"deck_context\": {\n    \"source_summary\": \"本教學文件說明教師如何在「不取代學生思考」的前提下，運用生成式 AI 與資料分析工具輔助專題研究與科展競賽。內容涵蓋題目發想、文獻檢索、實驗設計、數據整理、研究報告撰寫、簡報海報製作及答辯準備。\",\n    \"core_claim\": \"生成式 AI 與資料分析工具應作為『研究助教與檢核器』輔助專題研究，核心關鍵在於『學生主導、AI 協作、可查核』以兼顧研究品質與自主誠信。\",\n    \"canonical_terms\": [\n      \"人主導、AI 協作、可查核\",\n      \"操作化 (Operationalization)\",\n      \"前導試驗 (Pilot)\",\n      \"Tidy Data 與資料字典\",\n      \"PREP 回答結構\",\n      \"學術誠信與 AI 揭露\"\n    ]\n  }\n}\n\n## Style Reference Images To Inspect\n\n- Style Reference 1: /Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/origin_image/slide_01.png — approved sample slide style reference; match style only; do not copy layout or content\n\nInspect these images before generation to understand the approved deck style. Do not pass them to the image backend as input images unless this slide explicitly lists them under Input Images.\n\n## Slide\n{\n  \"number\": 75,\n  \"title\": \"示例：資料欄位與分析計畫\",\n  \"role\": \"concept\",\n  \"intent\": null\n}\n\n## Text\n{\n  \"title\": \"示例：資料欄位與分析計畫\",\n  \"key_points\": [\n    \"欄位規格：一列一個時間點，包含時間、條件、濃度、人數與批次\",\n    \"分析主要圖：①各條件 CO2 時間序列 ②各條件峰值/平均箱型圖\",\n    \"統計計畫：若重複天數足夠，進行獨立樣本 t 檢定或單因子 ANOVA\"\n  ],\n  \"speaker_focus\": null\n}\n\n## Layout\n{\n  \"role\": \"concept\",\n  \"intent\": \"展示整潔資料結構表，包含 Datetime, Condition, CO2_ppm, People_count, Batch 欄位與主要圖表計畫。\",\n  \"composition\": \"Visual style: concept presentation slide with clear textual points.\",\n  \"variation_rule\": \"keep clean sans-serif layout\"\n}\n\n## Visual Elements\n{\n  \"main_visual\": \"展示整潔資料結構表，包含 Datetime, Condition, CO2_ppm, People_count, Batch 欄位與主要圖表計畫。\",\n  \"supporting_elements\": \"minimal vector card layout\"\n}\n\n## Constraints\n[\n  \"The final image itself must contain the title and key points.\",\n  \"Ensure all text is readable and correctly spelled.\"\n]\n\n## Style Reference Rule\nUse the approved sample-slide style reference as visual guidance only. Match its palette, typography mood, density, texture, and overall visual identity. Do not copy its exact layout unless this slide's layout explicitly asks for it. For normal new slide generation, use the generate endpoint and express the inspected style through the prompt instead of attaching the sample as an edit input.\n\n## Universal Constraints\n- The final image itself must contain the title and key points.\n- Render Chinese text exactly and legibly; avoid garbled characters.\n- Keep the confirmed deck style consistent while varying layout by slide role.\n- No watermark, unrelated logo, or extra slide number.\n",
+  "out": "slide_75.png",
+  "candidate_out": "drafts/slide_75_candidate.png",
+  "input_images": [],
+  "style_reference_images": [
+    {
+      "path": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/origin_image/slide_01.png",
+      "role": "approved sample slide style reference",
+      "fidelity": "match style only; do not copy layout or content"
+    }
+  ],
+  "requires_context_images": false,
+  "expected_generation_mode": "generate",
+  "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+  "sample_generation_method": {
+    "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+    "tool_name": "scripts/image_gen.py",
+    "mode": "generate",
+    "prompt_source": "Visual brief of Slide 1 (Cover) based on Style A.",
+    "size": "1024x576 (16:9)",
+    "quality": "standard",
+    "approved_sample_path": "/Users/froglssh/Library/CloudStorage/GoogleDrive-frog@lssh.tp.edu.tw/我的雲端硬碟/0AI應用/0 AI輔助專題與科展/AI輔助專題研究與科展競賽＿教學簡報/origin_image/slide_01.png"
+  },
+  "generation_contract": {
+    "must_use_selected_image_backend": true,
+    "must_match_sample_generation_method": true,
+    "default_mode": "generate",
+    "use_edit_only_when": [
+      "input_images is non-empty",
+      "repairing an existing generated slide"
+    ],
+    "must_inspect_style_reference_images": true,
+    "forbidden_final_image_methods": [
+      "local drawing/rendering scripts",
+      "Pillow-generated slides",
+      "SVG/HTML/CSS/canvas screenshots",
+      "python-pptx/PptxGenJS/native PPT layout screenshots",
+      "manually composited text/image overlays"
+    ],
+    "must_return": [
+      "backend_used",
+      "selected_source",
+      "qa_note"
+    ]
+  }
+}
